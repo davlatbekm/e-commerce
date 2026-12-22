@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'shop.apps.ShopConfig',
     'cart.apps.CartConfig',
     'orders.apps.OrdersConfig',
+    'payment.apps.PaymentConfig'
 ]
 
 
@@ -133,3 +134,8 @@ MAILERS = {
 }
 
 CART_SESSION_ID = 'cart'
+
+
+STRIPE_SECRET_KEY = 'secret-key' # Secret key
+STRIPE_API_VERSION = '2026-12-16.endive'
+STRIPE_WEBHOOK_SECRET = "xxxxxxxxxxxxxxxxxxxxxxx"
