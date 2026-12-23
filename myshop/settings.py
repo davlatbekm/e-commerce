@@ -135,7 +135,8 @@ MAILERS = {
 
 CART_SESSION_ID = 'cart'
 
+STATIC_ROOT = BASE_DIR / 'static'
 
 STRIPE_SECRET_KEY = 'secret-key' # Secret key
 STRIPE_API_VERSION = '2026-12-16.endive'
-STRIPE_WEBHOOK_SECRET = "xxxxxxxxxxxxxxxxxxxxxxx"
+STRIPE_WEBHOOK_SECRET = "secret-key"
