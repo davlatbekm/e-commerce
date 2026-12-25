@@ -40,7 +40,8 @@ INSTALLED_APPS = [
     'shop.apps.ShopConfig',
     'cart.apps.CartConfig',
     'orders.apps.OrdersConfig',
-    'payment.apps.PaymentConfig'
+    'payment.apps.PaymentConfig',
+    'coupons.apps.CouponsConfig',
 ]
 
 
@@ -139,4 +140,8 @@ STATIC_ROOT = BASE_DIR / 'static'
 
 STRIPE_SECRET_KEY = 'secret-key' # Secret key
 STRIPE_API_VERSION = '2026-12-16.endive'
-STRIPE_WEBHOOK_SECRET = "secret-key"
+STRIPE_WEBHOOK_SECRET = "xxxxxxxxxxxxxxxxx"
+
+REDIS_HOST = 'localhost'
+REDIS_PORT = 6379
+REDIS_DB = 1
